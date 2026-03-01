@@ -1,0 +1,66 @@
+.about {
+  padding: var(--section-padding) 20px;
+  background-color: transparent;
+  color: var(--text-dark);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: auto;
+  text-align: center;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.subtitle {
+  margin: 1.5rem auto 4rem;
+  max-width: 600px;
+  color: color-mix(in srgb, var(--text-dark) 80%, transparent);
+  line-height: 1.7;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  /* Within sections: 60px could be used for major blocks, gap 2rem is fine for grid */
+}
+
+/* Card Rule */
+.card {
+  background: var(--color-card);
+  color: var(--text-light);
+  padding: 30px;
+  border-radius: var(--card-radius);
+  border: 1px solid var(--color-secondary);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--color-primary) 15%, transparent);
+  transition: all var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border: 1px solid var(--color-primary);
+  box-shadow: 0 15px 40px color-mix(in srgb, var(--color-primary) 30%, transparent);
+}
+
+.icon {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-secondary);
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.card p {
+  color: var(--color-secondary);
+  line-height: 1.6;
+}

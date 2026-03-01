@@ -1,0 +1,20 @@
+:root {
+    --color-bg: #d2e9fc;
+    --color-card: #08153d;
+    --color-primary: #0F52BA;
+    --color-secondary: #A6C5D7;
+
+    --text-light: #ffffff;
+    --text-dark: #000926;
+
+    --container-width: 1200px;
+    --section-padding: 100px;
+    --card-radius: 18px;
+    --transition-smooth: 0.3s ease;
+}
+
+.container-large {
+    width: 80%;
+    max-width: 1400px;
+    margin: 0 auto;
+}

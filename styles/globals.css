@@ -119,7 +119,10 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
-    @apply bg-background text-foreground;
+    background-color: var(--color-bg);
+    color: var(--text-dark);
+    font-family: var(--font-sans), sans-serif;
   }
 }

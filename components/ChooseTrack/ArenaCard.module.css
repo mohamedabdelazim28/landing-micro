@@ -1,0 +1,185 @@
+.card {
+    --radius: var(--card-radius);
+    position: relative;
+    background: var(--color-card);
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius);
+    padding: 0;
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: transform var(--transition-smooth),
+        border-color var(--transition-smooth),
+        box-shadow var(--transition-smooth);
+    box-shadow: 0 10px 30px color-mix(in srgb, var(--color-primary) 15%, transparent);
+}
+
+.card:hover {
+    transform: translateY(-8px) !important;
+    border-color: var(--color-primary);
+    box-shadow: 0 15px 40px color-mix(in srgb, var(--color-primary) 30%, transparent);
+}
+
+.active {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 24px color-mix(in srgb, var(--color-primary) 20%, transparent);
+}
+
+.active:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 36px color-mix(in srgb, var(--color-primary) 35%, transparent),
+        0 12px 40px color-mix(in srgb, var(--color-card) 60%, transparent);
+}
+
+/* ── Hover glow overlay (GSAP-driven opacity) ── */
+.hoverGlow {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius);
+    background: radial-gradient(ellipse at 50% 0%,
+            color-mix(in srgb, var(--color-primary) 10%, transparent) 0%,
+            transparent 70%);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.active .hoverGlow {
+    background: radial-gradient(ellipse at 50% 0%,
+            color-mix(in srgb, var(--color-primary) 15%, transparent) 0%,
+            transparent 70%);
+}
+
+/* ── Icon area ── */
+.iconArea {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    background: linear-gradient(180deg,
+            color-mix(in srgb, var(--color-secondary) 10%, transparent) 0%,
+            transparent 100%);
+    z-index: 2;
+}
+
+.active .iconArea::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 80px;
+    background: radial-gradient(ellipse at center top,
+            color-mix(in srgb, var(--color-primary) 20%, transparent) 0%,
+            transparent 70%);
+    pointer-events: none;
+}
+
+.iconSvg {
+    width: 40px;
+    height: 40px;
+    color: var(--color-secondary);
+    transition: color var(--transition-smooth), transform var(--transition-smooth);
+}
+
+.card:hover .iconSvg {
+    color: var(--text-light);
+    transform: scale(1.08);
+}
+
+.active .iconSvg {
+    color: var(--text-light);
+}
+
+/* ── Content ── */
+.content {
+    padding: 10px 30px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-light);
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+/* ── Meta row ── */
+.meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.metaLabel {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-secondary);
+}
+
+.metaValue {
+    font-weight: 700;
+    font-size: 11px;
+}
+
+.rankValue {
+    color: var(--text-light);
+}
+
+.playBtn {
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    letter-spacing: 0.01em;
+    transition: opacity 0.2s ease, box-shadow 0.25s ease, background 0.3s ease, color 0.3s ease;
+    will-change: transform;
+}
+
+.playBtn:active {
+    transform: scale(0.97) !important;
+}
+
+.playBtnPrimary {
+    background: var(--color-primary);
+    color: var(--text-light);
+    border: none;
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--color-primary) 30%, transparent);
+}
+
+.playBtnPrimary:hover {
+    background: color-mix(in srgb, var(--color-primary) 80%, black);
+    box-shadow: 0 6px 16px color-mix(in srgb, var(--color-primary) 40%, transparent);
+}
+
+.playBtnPrimary:active {
+    background: color-mix(in srgb, var(--color-primary) 60%, black);
+}
+
+.playBtnInactive {
+    background: color-mix(in srgb, var(--color-secondary) 10%, transparent);
+    color: var(--color-secondary);
+    border: 1px solid color-mix(in srgb, var(--color-secondary) 20%, transparent);
+}
+
+.playBtnInactive:hover {
+    background: color-mix(in srgb, var(--color-secondary) 15%, transparent);
+    border-color: color-mix(in srgb, var(--color-secondary) 30%, transparent);
+    color: var(--text-light);
+}

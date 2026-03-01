@@ -1,0 +1,104 @@
+.cta {
+    position: relative;
+    background: var(--color-card);
+    padding: 4rem 3rem;
+    border-radius: var(--card-radius);
+    border: 1px solid var(--color-secondary);
+    margin: var(--section-padding) auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    color: var(--text-light);
+    box-shadow: 0 10px 30px color-mix(in srgb, var(--color-primary) 15%, transparent);
+}
+
+.content {
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: bolder;
+    margin-bottom: 1rem;
+    color: var(--text-light);
+}
+
+.text {
+    font-size: 1.1rem;
+    color: var(--color-secondary);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.button {
+    position: relative;
+    background: var(--color-primary);
+    color: var(--text-light);
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all var(--transition-smooth);
+    box-shadow: 0 10px 20px color-mix(in srgb, var(--color-primary) 35%, transparent);
+    z-index: 3;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    background: color-mix(in srgb, var(--color-primary) 80%, black);
+    box-shadow: 0 15px 30px color-mix(in srgb, var(--color-primary) 45%, transparent);
+}
+
+.button:active {
+    transform: translateY(-2px);
+}
+
+.button::after {
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 20px;
+    background: color-mix(in srgb, var(--color-primary) 40%, transparent);
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    filter: blur(20px);
+    border-radius: 50%;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.trophy {
+    position: absolute;
+    right: -30px;
+    bottom: 0px;
+    width: 225px;
+    height: 225px;
+    background: url("/trophy.png") no-repeat center;
+    background-size: contain;
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .cta {
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 1.5rem;
+        margin: calc(var(--section-padding) / 2) 20px;
+    }
+
+    .title {
+        font-size: 36px;
+    }
+
+    .trophy {
+        display: none;
+    }
+}

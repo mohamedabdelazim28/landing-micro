@@ -48,17 +48,8 @@ export default function ForgotPasswordPage() {
             </div>
 
             <div className="auth-form">
-              <div style={{
-                borderRadius: '0.5rem',
-                backgroundColor: '#1A2D5C',
-                border: '1px solid #2D4A7F',
-                padding: '1rem'
-              }}>
-                <p style={{
-                  fontSize: '0.875rem',
-                  color: '#D6E6F3',
-                  margin: 0
-                }}>
+              <div className="auth-success" style={{ textAlign: 'center' }}>
+                <p className="auth-success-text">
                   {email}
                 </p>
               </div>
@@ -67,30 +58,16 @@ export default function ForgotPasswordPage() {
                 Back to Login
               </Link>
 
-              <div style={{
-                textAlign: 'center'
-              }}>
-                <p style={{
-                  fontSize: '0.875rem',
-                  color: '#7A8FA8',
-                  margin: 0
-                }}>
+              <div className="auth-footer">
+                <p className="auth-subtitle">
                   Didn't receive the email?{' '}
                   <button
                     onClick={() => {
                       setSuccess(false)
                       setEmail('')
                     }}
-                    style={{
-                      color: '#4A90E2',
-                      backgroundColor: 'transparent',
-                      border: 'none',
-                      cursor: 'pointer',
-                      textDecoration: 'underline',
-                      transition: 'color 0.2s ease'
-                    }}
-                    onMouseOver={(e) => (e.currentTarget.style.color = '#6BA3E5')}
-                    onMouseOut={(e) => (e.currentTarget.style.color = '#4A90E2')}
+                    className="form-link"
+                    style={{ background: 'transparent', border: 'none', cursor: 'pointer', textDecoration: 'underline' }}
                   >
                     Try again
                   </button>
@@ -155,15 +132,8 @@ export default function ForgotPasswordPage() {
               {isLoading ? 'Sending...' : 'Send Reset Link'}
             </button>
 
-            <div style={{
-              textAlign: 'center'
-            }}>
-              <Link href="/auth/login" style={{
-                fontSize: '0.875rem',
-                color: '#4A90E2',
-                textDecoration: 'none',
-                transition: 'color 0.2s ease'
-              }}>
+            <div className="auth-footer">
+              <Link href="/auth/login" className="form-link">
                 Back to Login
               </Link>
             </div>

@@ -1,0 +1,235 @@
+.leaderboard-section {
+    width: 100%;
+    background-color: transparent;
+    padding: var(--section-padding) 0;
+    display: flex;
+    justify-content: center;
+}
+
+.section-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+    width: 100%;
+}
+
+.section-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: color-mix(in srgb, var(--text-dark) 80%, transparent);
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.leaderboard-card {
+    width: 80%;
+    height: 500px;
+    background-color: var(--color-card);
+    border-radius: var(--card-radius);
+    padding: 30px;
+    box-shadow: 0 10px 30px color-mix(in srgb, var(--color-primary) 15%, transparent);
+    border: 1px solid var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Table Styles */
+.table-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 60px 1fr 80px;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-secondary) 20%, transparent);
+    margin-bottom: 8px;
+}
+
+.table-header .col {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.table-body {
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+    gap: 5px;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 80px;
+    gap: 16px;
+    align-items: center;
+    padding: 16px 20px;
+    border-radius: 12px;
+    transition: all var(--transition-smooth);
+    background-color: transparent;
+}
+
+.table-row:hover:not(.highlighted) {
+    background-color: color-mix(in srgb, var(--color-primary) 10%, transparent);
+    transform: translateX(4px);
+}
+
+.table-row.highlighted {
+    background: linear-gradient(90deg, var(--color-primary) 0%, color-mix(in srgb, var(--color-primary) 80%, transparent) 100%);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--color-primary) 30%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.table-row.highlighted .col,
+.table-row.highlighted .player-name {
+    color: var(--text-light);
+    font-weight: 600;
+}
+
+/* Table Columns */
+.col {
+    font-size: 14px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.rank-col {
+    text-align: left;
+}
+
+.player-col {
+    text-align: left;
+}
+
+.rp-col {
+    text-align: right;
+}
+
+/* Player Info */
+.player-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.player-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 2px solid color-mix(in srgb, var(--color-secondary) 30%, transparent);
+    transition: transform var(--transition-smooth);
+}
+
+.table-row:hover .player-avatar {
+    transform: scale(1.1);
+}
+
+.player-name {
+    font-weight: 500;
+    color: var(--text-light);
+}
+
+.card-footer {
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 24px;
+}
+
+.view-full-link {
+    font-size: 13px;
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all var(--transition-smooth);
+    display: inline-block;
+}
+
+.view-full-link:hover {
+    color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 36px;
+    }
+
+    .section-subtitle {
+        font-size: 14px;
+    }
+
+    .leaderboard-card {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .table-header,
+    .table-row {
+        grid-template-columns: 50px 1fr 70px;
+        gap: 12px;
+        padding: 14px 16px;
+    }
+
+    .player-avatar {
+        width: 28px;
+        height: 28px;
+    }
+
+    .table-header .col,
+    .col {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-header {
+        margin-bottom: 32px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .section-subtitle {
+        font-size: 13px;
+    }
+
+    .leaderboard-card {
+        padding: 20px 16px;
+    }
+
+    .table-header,
+    .table-row {
+        grid-template-columns: 45px 1fr 60px;
+        gap: 8px;
+        padding: 12px 12px;
+    }
+
+    .player-avatar {
+        width: 24px;
+        height: 24px;
+    }
+
+    .col {
+        font-size: 11px;
+    }
+}

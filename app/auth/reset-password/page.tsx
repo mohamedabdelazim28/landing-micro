@@ -67,15 +67,8 @@ export default function ResetPasswordPage() {
       <div className="auth-container">
         <div className="auth-wrapper">
           <div className="auth-card">
-            <div style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: '3rem 1rem'
-            }}>
-              <p style={{
-                color: '#A8C5E0'
-              }}>
+            <div className="auth-header" style={{ alignItems: 'center', justifyContent: 'center', padding: '3rem 1rem' }}>
+              <p className="auth-subtitle">
                 Loading...
               </p>
             </div>
@@ -103,10 +96,7 @@ export default function ResetPasswordPage() {
             </div>
 
             <div className="auth-form">
-              <div style={{
-                display: 'flex',
-                justifyContent: 'center'
-              }}>
+              <div className="auth-logo-container">
                 <div className="auth-success-icon">
                   <svg
                     width="32"
@@ -154,9 +144,7 @@ export default function ResetPasswordPage() {
           </div>
 
           {error && (
-            <div className="auth-error" style={{
-              marginBottom: '1.5rem'
-            }}>
+            <div className="auth-error" style={{ marginBottom: '1.5rem' }}>
               <p className="auth-error-text">{error}</p>
             </div>
           )}

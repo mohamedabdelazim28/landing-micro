@@ -1,11 +1,11 @@
 .footer {
-  background-color: #0a0f2c;
-  color: #FFFFFF;
+  background-color: var(--color-card);
+  color: var(--text-light);
   padding: 4rem 1rem;
 }
 
 .footer-container {
-  max-width: 1200px;
+  max-width: var(--container-width);
   margin: 0 auto;
 }
 
@@ -22,7 +22,7 @@
 }
 
 .footer-section h3 {
-  color: #FFFFFF;
+  color: var(--text-light);
   font-weight: 600;
   margin-bottom: 1rem;
   font-size: 1.1rem;
@@ -38,18 +38,18 @@
   gap: 0.5rem;
   margin-bottom: 1rem;
   text-decoration: none;
-  color: #FFFFFF;
+  color: var(--text-light);
 }
 
 .footer-logo-icon {
   width: 2.5rem;
   height: 2.5rem;
-  background-color: #0F52BA;
+  background-color: var(--color-primary);
   border-radius: 0.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #FFFFFF;
+  color: var(--text-light);
   font-weight: 700;
   font-size: 1.1rem;
 }
@@ -57,11 +57,11 @@
 .footer-logo-text {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #FFFFFF;
+  color: var(--text-light);
 }
 
 .footer-description {
-  color: #A6C5D7;
+  color: var(--color-secondary);
   font-size: 0.9rem;
   line-height: 1.6;
 }
@@ -74,14 +74,14 @@
 }
 
 .footer-link {
-  color: #A6C5D7;
+  color: var(--color-secondary);
   text-decoration: none;
   font-size: 0.9rem;
-  transition: color 0.2s ease;
+  transition: color var(--transition-smooth);
 }
 
 .footer-link:hover {
-  color: #FFFFFF;
+  color: var(--text-light);
 }
 
 .footer-social {
@@ -92,19 +92,19 @@
 .social-icon {
   width: 2.5rem;
   height: 2.5rem;
-  background-color: rgba(15, 82, 186, 0.2);
+  background-color: color-mix(in srgb, var(--color-primary) 20%, transparent);
   border-radius: 0.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: all var(--transition-smooth);
   text-decoration: none;
-  color: #FFFFFF;
+  color: var(--text-light);
 }
 
 .social-icon:hover {
-  background-color: rgba(15, 82, 186, 0.4);
+  background-color: color-mix(in srgb, var(--color-primary) 40%, transparent);
 }
 
 .social-icon svg {
@@ -114,7 +114,7 @@
 
 .footer-divider {
   border: none;
-  border-top: 1px solid rgba(15, 82, 186, 0.3);
+  border-top: 1px solid color-mix(in srgb, var(--color-primary) 30%, transparent);
   margin: 2rem 0;
 }
 
@@ -126,7 +126,7 @@
 }
 
 .footer-copyright {
-  color: #A6C5D7;
+  color: var(--color-secondary);
   font-size: 0.9rem;
 }
 
@@ -136,14 +136,14 @@
 }
 
 .footer-bottom-link {
-  color: #A6C5D7;
+  color: var(--color-secondary);
   text-decoration: none;
   font-size: 0.9rem;
-  transition: color 0.2s ease;
+  transition: color var(--transition-smooth);
 }
 
 .footer-bottom-link:hover {
-  color: #FFFFFF;
+  color: var(--text-light);
 }
 
 /* Mobile Styles */

@@ -2,7 +2,7 @@
   position: relative;
   width: 100%;
   height: 100vh;
-  background-color: #0a0f2c;
+  background-color: var(--color-card);
   overflow: hidden;
 }
 
@@ -51,7 +51,7 @@
 .hero-title {
   font-size: 3.5rem;
   font-weight: 700;
-  color: #FFFFFF;
+  color: var(--text-light);
   text-align: center;
   margin-bottom: 1rem;
   line-height: 1.2;
@@ -61,48 +61,11 @@
 .hero-subtitle {
   font-size: 1.25rem;
   font-weight: 600;
-  color: #A6C5D7;
+  color: var(--color-secondary);
   text-align: center;
   text-wrap: balance;
 }
 
-/* Navigation Arrows */
-.hero-arrow-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 20;
-  background-color: rgba(255, 255, 255, 0.2);
-  backdrop-filter: blur(10px);
-  border: none;
-  border-radius: 50%;
-  padding: 0.75rem;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  width: 3rem;
-  height: 3rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-arrow-btn:hover {
-  background-color: rgba(255, 255, 255, 0.4);
-}
-
-.hero-arrow-btn svg {
-  width: 1.5rem;
-  height: 1.5rem;
-  color: #FFFFFF;
-}
-
-.hero-arrow-left {
-  left: 2rem;
-}
-
-.hero-arrow-right {
-  right: 2rem;
-}
 
 /* Dot Indicators */
 .hero-dots {
@@ -131,7 +94,7 @@
 }
 
 .hero-dot.active {
-  background-color: #0F52BA;
+  background-color: var(--color-primary);
   width: 1.5rem;
   border-radius: 0.25rem;
 }
